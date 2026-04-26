@@ -1,5 +1,5 @@
-let num1 = prompt(`inserisci il primo numero`);
-let num2 = prompt(`inserisci il secondo numero`);
+let num1 = Number(prompt(`inserisci il primo numero`));
+let num2 = Number(prompt(`inserisci il secondo numero`));
 let somma = num1 + num2;
 let sottrazione = num1 - num2;
 let moltiplicazione = num1 * num2;
